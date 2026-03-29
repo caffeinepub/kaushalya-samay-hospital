@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "PlusJakartaSans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Hospital brand palette */
+    --teal-primary: 0.44 0.09 185;
+    --teal-dark: 0.35 0.085 220;
+    --teal-footer: 0.27 0.07 225;
+    --red-emergency: 0.55 0.19 25;
+    --green-teal: 0.5 0.1 170;
+    --tile-bg: 0.95 0.02 210;
+    --body-text: 0.25 0.01 250;
+    --muted-text: 0.52 0.01 250;
+
+    --background: 1 0 0;
+    --foreground: 0.25 0.01 250;
+    --card: 1 0 0;
+    --card-foreground: 0.25 0.01 250;
+    --popover: 1 0 0;
+    --popover-foreground: 0.25 0.01 250;
+    --primary: 0.44 0.09 185;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.95 0.02 210;
+    --secondary-foreground: 0.44 0.09 185;
+    --muted: 0.96 0 0;
+    --muted-foreground: 0.52 0.01 250;
+    --accent: 0.95 0.02 210;
+    --accent-foreground: 0.44 0.09 185;
+    --destructive: 0.55 0.19 25;
+    --destructive-foreground: 1 0 0;
+    --border: 0.91 0.01 210;
+    --input: 0.91 0.01 210;
+    --ring: 0.44 0.09 185;
+    --chart-1: 0.44 0.09 185;
+    --chart-2: 0.5 0.1 170;
+    --chart-3: 0.35 0.085 220;
+    --chart-4: 0.55 0.19 25;
+    --chart-5: 0.27 0.07 225;
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.25 0.01 250;
+    --sidebar-primary: 0.44 0.09 185;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.95 0.02 210;
+    --sidebar-accent-foreground: 0.44 0.09 185;
+    --sidebar-border: 0.91 0.01 210;
+    --sidebar-ring: 0.44 0.09 185;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "PlusJakartaSans", "Inter", system-ui, sans-serif;
+  }
+}
